@@ -75,7 +75,7 @@ type Family = 'unix' | 'windows';
  * @example
  * ```typescript
  * import { family } from '@tauri-apps/plugin-os';
- * const family = family();
+ * const osFamily = family();
  * ```
  *
  * @returns The operating system family.
@@ -124,8 +124,8 @@ declare function exeExtension(): string;
  * @example
  * ```typescript
  * import { locale } from '@tauri-apps/plugin-os';
- * const locale = await locale();
- * if (locale) {
+ * const userLocale = await locale();
+ * if (userLocale) {
  *    // use the locale string here
  * }
  * ```
@@ -139,7 +139,7 @@ declare function locale(): Promise<string | null>;
  * @example
  * ```typescript
  * import { hostname } from '@tauri-apps/plugin-os';
- * const hostname = await hostname();
+ * const host = await hostname();
  * ```
  *
  * @returns A promise resolving to the host name of the operating system.
